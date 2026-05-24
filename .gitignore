@@ -1,0 +1,19 @@
+# Environment files
+.env
+config/env.php
+
+# Vendor packages
+/vendor/
+
+# Uploaded files
+/uploads/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
